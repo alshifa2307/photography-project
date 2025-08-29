@@ -1,0 +1,515 @@
+/* home section start*/
+* {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+header {
+  background-image: url('./images/bghome2.jpeg');
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  background-size: cover;
+  overflow: hidden;
+}
+
+#navbar {
+  color: aliceblue;
+  font-size: 80px;
+  position: fixed;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-left: 582px;
+  background-color: black;
+  flex-wrap: wrap;
+  overflow: hidden;
+}
+
+#navbar .navlinks {
+  gap: 450px;
+  list-style: none;
+  display: flex;
+}
+
+#navbar li a {
+  float: left;
+  color: white;
+  padding-top: 70px;
+  padding-bottom: 0px;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+.navlinks li a:hover {
+  color: blueviolet
+}
+
+.signin{
+  margin-right:1031px ;
+}
+.logo {
+  height: 6px;
+}
+.start{
+  padding-left: 2616px;
+}
+.start h1 {
+  color: black;
+  font-size: 150px;
+  text-align: center;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  text-decoration: underline;
+}
+
+.start p {
+  color: black;
+  font-size: 100px;
+  text-align: center;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  padding-top: 700px;
+}
+
+.start h3 {
+  color: black;
+  font-size: 70px;
+  text-align: center;
+  padding-top: 20px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+/* button {
+  background-color: black;
+   color: white; 
+  border-radius: 90px;
+  font-size: 60px;
+  cursor: pointer;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  margin-bottom: 740px; 
+  margin-top: 550px;
+  padding: 50px;
+} */
+
+.btn {
+  margin-bottom: 740px;
+  font-size: 100px;
+  background-color: #111;
+  padding: 50px;
+  border-radius: 100px;
+  margin-left: 1500px;
+  margin-top: 500px;
+  text-decoration: none;
+  text-align: center;
+}
+
+.btn:hover {
+  background-color: brown;
+}
+
+/* home section end */
+
+
+/* about us  and review section */
+
+.img1{
+  margin-left: 496px;
+}
+.img2{
+  margin-left: 925px;
+}
+.img3{
+  margin-left: 1081px;
+}
+.img4{
+  margin-left: 855px;
+}
+.abttitle{
+  display: flex;
+  font-size: 90px;
+  text-transform: capitalize;
+  column-count: 4;
+  column-gap: 30px;
+}
+.t1{
+  margin-left: 472px;
+}
+.t2{
+  margin-left: 932px;
+}
+.t3{
+  margin-left: 1069px;
+}
+.t4{
+  margin-left: 763px;
+}
+.abtinfo{
+  display: flex;
+  font-size: 70px;
+  text-align: center;
+  column-count: 4;
+  column-gap: 908px;
+}
+.p1{
+  margin-left: 400px;
+}
+.p2{
+  padding-right: 262px;
+}
+/* about us section end */
+
+/* gallery section start */
+.gallery{
+  font-size: 55px;
+  text-align: center;
+  margin-top: 40px;
+}
+
+.gallery1{
+  display: flex;
+}
+
+.gallery2{
+  display: flex;
+}
+
+
+.card1 {
+  margin-left: 670px;
+  border: 1px solid grey;
+  margin-bottom: 300px;
+}
+.card2 {
+  margin-left: 670px;
+  border: 1px solid grey;
+  margin-bottom: 300px;
+}
+.card3 {
+  margin-left: 670px;
+  border: 1px solid grey;
+  margin-bottom: 300px;
+}
+.card4 {
+  margin-left: 1641px;
+  border: 1px solid grey;
+  margin-bottom: 300px;
+}
+.card5 {
+  margin-left: 670px;
+  border: 1px solid grey;
+  margin-bottom: 300px;
+}
+.gallery img {
+  /* padding-top: 30px; */
+  height: 1844px;
+  transition: height 1s;
+}
+
+.gallery img:hover {
+  /* transform: scaleY(1.1); */
+  height:2000px;
+  
+}
+
+.card1 button{
+  margin-top: 100px;
+  margin-bottom: 100px;
+  overflow: hidden;
+  color: wheat;
+  font-size: 60px;
+  background-color: black;
+  padding: 40px;
+}
+.card1 button:hover{
+  color: black;
+  background-color: white;
+}
+.card2 button{
+  margin-top: 100px;
+  color: wheat;
+  margin-bottom: 100px;
+  font-size: 60px;
+  background-color: black;
+  padding: 40px;
+}
+.card2 button:hover{
+  color: black;
+  background-color: white;
+}
+.card3 button{
+  margin-top: 100px;
+  color: wheat;
+  margin-bottom: 100px;
+  font-size: 60px;
+  background-color: black;
+  padding: 40px;
+}
+.card3 button:hover{
+  color: black;
+  background-color: white;
+}
+.card4 button{
+  margin-top: 100px;
+  color: wheat;
+  margin-bottom: 100px;
+  font-size: 60px;
+  background-color: black;
+  padding: 40px;
+}
+.card4 button:hover{
+  color: black;
+  background-color: white;
+}
+.card5 button{
+  margin-top: 100px;
+  color: wheat;
+  margin-bottom: 100px;
+  font-size: 60px;
+  background-color: black;
+  padding: 40px;
+}
+.card5 button:hover{
+  color: black;
+  background-color: white;
+}
+
+.section1 {
+  max-width: 250px;
+  text-align: center;
+  font-size: 85px;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
+}
+
+/* gallery section end */
+
+/* book now section start */
+
+.formcontainer {
+  max-width: 6000px;
+  background-image: url('./images/bgform.avif');
+  background-repeat: no-repeat;
+  background-size: cover;
+  margin: 50px auto;
+  padding: 300px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+  height: 95vh;
+  overflow: hidden;
+}
+
+
+h2 {
+  text-align: center;
+  margin-bottom: 150px;
+  font-size: 90px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+.row {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 15px;
+}
+
+.form-group {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  font-size: 80px;
+}
+
+input,
+select {
+  padding: 40px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  margin-top: 5px;
+  font-size: 60px;
+}
+
+.button {
+  background-color: #003366;
+  color: white;
+  border-radius: 20px;
+  font-size: 60px;
+  cursor: pointer;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  margin-bottom: 740px;
+  margin-top: 160px;
+  width: 200px;
+  display: block;
+  float: left;
+  margin: 200px auto;
+  padding-right: 250px;
+  padding-left: 100px;
+}
+
+.button:hover {
+  background-color: #0055aa;
+}
+
+/* book now section end */
+
+/* sign in section start */
+.login-container {
+  background: linear-gradient(135deg, #eb74db, #7385d4);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-box {
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  width: 2000px;
+  height: 1900px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.login-box h2 {
+  margin-bottom: 100px;
+}
+
+.input-box {
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+.input-box label {
+  display: block;
+  margin-bottom: 30px;
+  font-size: 54px;
+}
+
+.input-box input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin-bottom: 50px;
+}
+
+.input-box a {
+  display: block;
+  margin-top: 45px;
+  font-size: 52px;
+  text-align: right;
+  text-decoration: none;
+  color: #888;
+}
+
+.input-box a:hover {
+  color: #ff00ff;
+}
+
+.loginbtn {
+  width: 100%;
+  padding: 50px;
+  background: linear-gradient(to right, #ff00ff, #0072ff);
+  border: none;
+  color: #fff;
+  font-weight: bold;
+  border-radius: 25px;
+  margin: 10px 0;
+  cursor: pointer;
+  margin-top: 400px;
+  font-size: 80px;
+}
+
+.signup-link {
+  margin-top: 150px;
+  font-size: 53px;
+}
+
+/* sign in section end */
+
+/* footer section start */
+.footer {
+  background-color: #111;
+  color: #eee;
+  padding: 40px 20px;
+  text-align: center;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.footer h2 {
+  font-size: 120px;
+  margin-bottom: 50px;
+}
+
+.footer p {
+  font-size: 54px;
+  max-width: 600px;
+  margin: 0 auto 20px;
+  color: #bbb;
+}
+
+.social-icons a {
+  color: #eee;
+  margin: 0 10px;
+  font-size: 88px;
+  display: inline-block;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: #ff9900;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+
+.footer-links li {
+  display: inline;
+  margin: 0 15px;
+}
+
+.footer-links a {
+  color: #eee;
+  text-decoration: none;
+  font-weight: 1000;
+  transition: 0.3s;
+  font-size: 60px;
+}
+
+.footer-links a:hover {
+  color: #ff9900;
+}
+
+.footer a {
+  color: #eee;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+.footer .copyright {
+  font-size: 43px;
+  color: #777;
+  margin-top: 20px;
+}
+
+/* footer section end */
+/* wedding section start */
+.wedhead{
+  margin-top: 100px;
+  font-size: 100px;
+  word-spacing: 50px;
+}
+.weddingbabyimages img{
+  border: 20px solid black;
+}
+.weddingbabyimages img:hover{
+  opacity: 0.7;
+}
+/* wedding section end */

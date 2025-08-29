@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>home page</title>
+    <link rel="stylesheet" href="./home.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+    <!-- home section start -->
+    <section id="home"></section>
+    <header>
+        <div class="background">
+            <nav id="navbar">
+                <ul class="navlinks">
+                    <li><a href="#home">HOME</a></li>
+                    <li><a href="#aboutus">ABOUT US</a></li>
+                    <li><a href="#gallery">GALLERY</a></li>
+                    <center>
+                        <li><img src="./images/logo.jpg" alt="logo" height="200px"></li>
+                    </center>
+                    <li><a href="#booknow">BOOK NOW</a></li>
+                    <li><a href="#signin" style="padding-left: 26px; padding-right: 20px;" class="signin">SIGN IN</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+
+        <section class="start">
+            <p>Welcome to,</p>
+            <h1>PicsWorld Photography</h1>
+            <h3>where every frame captures the beauty of real moments.</h3>
+            <button class="btn"><a href="#booknow" >BOOK NOW</a></button>
+        </section>
+        
+    </header>
+    </section>
+    <hr>
+    <!-- home section end -->
+
+
+    <!-- about us section -->
+
+    <div class="about-us">
+        <div class="abtimg">
+            <img src="./images/img1.avif" alt="img1" height="900px" class="img1">
+            <img src="./images/img2.avif" alt="img2" height="900px" class="img2">
+            <img src="./images/img3.avif" alt="img3" class="img3">
+            <img src="./images/img4.avif" alt="img4" class="img4">
+        </div>
+        <div class="abttitle">
+            <h3 class="t1">who we are?</h3>
+            <h3 class="t2">what we do?</h3>
+            <h3 class="t3">our approach</h3>
+            <h3 class="t4">why choose us?</h3>
+        </div>
+        <div class="abtinfo">
+            <p class="p1">We are a team of passionate photographers who believe in the power of storytelling through
+                images.</p>
+            <p class="p2">From wedding and portraits to lifestyle shoots and brand photography, we specialize in turning
+                everyday moments into magic.</p>
+            <p class="p3">We believe in natural, authentic photography.
+            </p>
+            <p class="p4">Choosing us means more than just hiring a photographer - it's partnering with someone who
+                genuinely cares about your experience.</p>
+        </div>
+    </div>
+    <hr>
+    <!-- about us section end -->
+
+    <!-- gallery section start -->
+    <section id="gallery">
+        <div class="gallery">
+            <div class="gallery1">
+                <div class="card1">
+                    <img src="./wedding images/weddingimg1.avif" alt="galleryimg1" width="1500px">
+                    <h1>WEDDING PHOTOSHOOT</h1>
+                    <a href="./wedding.html" target="_self"><button>VIEW</button></a>
+                </div>
+                <div class="card2">
+                    <img src="./baby images/babyphotoshoot.avif" alt="galleryimg2">
+                    <h1>BABY PHOTOSHOOT</h1>
+                    <a href="./baby.html" target="_self"><button>VIEW</button></a>
+                </div>
+                <div class="card3">
+                    <img src="./brand images/brandphotoshoot1.avif" alt="galleryimg3">
+                    <h1>BRAND PHOTOSHOOT</h1>
+                    <a href="./brand.html" target="_self"><button>VIEW</button></a>
+                </div>
+            </div>
+            <div class="gallery2">
+                <div class="card4">
+                    <img src="./engagement/engagementimg1.avif" alt="galleryimg4"  width="1700px">
+                    <h1>ENGAGEMENT PHOTOSHOOT</h1>
+                    <a href="./enagement.html" target="_self"><button>VIEW</button></a>
+                </div>
+                <div class="card5">
+                    <img src="./nature images/naturephoto.avif" alt="galleryimg4"  width="1500px">
+                    <h1>NATURE PHOTOSHOOT</h1>
+                    <a href="./nature.html" target="_self"><button>VIEW</button></a>
+                </div>
+            </div>
+        </div>
+
+    </section>
+    <hr>
+    <!-- gallery section end -->
+
+    <!-- Book now section start -->
+    <section id="booknow">
+        <div class="formcontainer">
+            <h2>Booking Form</h2>
+            <form action="./booknow.html">
+                <div class="row">
+                    <div class="form-group">
+                        <label for="firstname">First Name*</label>
+                        <input type="text" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="lastname">Last Name*</label>
+                        <input type="text" required id="lastname">
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="form-group">
+                        <label for="email">Email*</label>
+                        <input type="email" required id="email">
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone*</label>
+                        <input type="tel" required id="phone">
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="form-group">
+                        <label for="photoshootdate">Photoshoot Date*</label>
+                        <input type="date" id="photoshootdate" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="time">Photoshoot Time*</label>
+                        <input type="time" id="time" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label title="package">Package*</label>
+                    <select required>
+                        <option value="">Please Select</option>
+                        <option value="1">Wedding Photoshoot Package</option>
+                        <option value="2">Baby Photoshoot Package</option>
+                        <option value="3+">Engagement Photoshoot Package</option>
+                        <option value="3+">Brand Photoshoot Package</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="button">BOOK</button>
+            </form>
+
+        </div>
+    </section>
+    <hr>
+    <!-- book now section end -->
+
+    <!-- sign in section start -->
+    <section id="signin">
+        <div class="login-container">
+            <div class="login-box">
+                <h2>Login</h2>
+                <form action="./signin.html">
+                    <div class="input-box">
+                        <label>Username</label>
+                        <input type="text" placeholder="Type your username" required>
+                    </div>
+                    <div class="input-box">
+                        <label>Password</label>
+                        <input type="password" placeholder="Type your password" required>
+                        <a href="#">Forgot password?</a>
+                    </div>
+                    <button type="submit" class="loginbtn">Login</button>
+                    <p class="signup-link">Or Sign Up Using <a href="#">SIGN UP</a></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- sign in section end -->
+
+    <!-- footer start -->
+    <section id="footer">
+        <footer class="footer">
+            <div class="footer-container">
+                <h2>PicsWorld</h2>
+                <p>PicsWorld is a photography website where you can explore stunning visuals and get creative
+                    inspiration.</p>
+
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#aboutus">About Us</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#booknow">Book Now</a></li>
+                    <li><a href="#reviews">Reviews</a></li>
+                    <li><a href="#signin">Sign in</a></li>
+                </ul>
+
+                <p class="copyright">
+                    &copy; 2025 <a href="#home">PicsWorld</a>. All rights reserved.
+                </p>
+            </div>
+        </footer>
+    </section>
+    <!-- footer end -->
+</body>
+
+</html>
